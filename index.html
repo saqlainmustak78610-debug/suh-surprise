@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Suh 💌</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(145deg,#fffafd,#ffe5ef);color:#89556b;font-family:Georgia,serif;text-align:center}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:25px}
+.small{letter-spacing:4px;font:11px Arial;color:#c17c99}
+h1{font-size:55px;font-weight:normal;color:#c66f93;margin:20px 0}
+p{line-height:1.8}
+button{background:#d982a4;color:white;border:0;border-radius:30px;padding:14px 25px;font-size:15px;cursor:pointer}
+section{padding:55px 18px;max-width:750px;margin:auto}
+h2{font-size:30px;font-weight:normal;color:#c66f93}
+.heart{font-size:40px;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:15px;background:#f7dce7}
+.gallery img:first-child{grid-column:span 2;height:260px}
+.card{background:white;padding:25px;border-radius:20px;line-height:2;box-shadow:0 5px 25px #d99ab522}
+audio{width:100%;margin-top:15px}
+footer{padding:35px;color:#bd7993}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<div class="small">A LITTLE WORLD MADE FOR YOU</div>
+<div class="heart">♡</div>
+<h1>For Suh 💌</h1>
+<p>Some feelings are too beautiful for words.<br>
+So I made this little world for you.</p>
+<button onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">
+Open My Heart ♡
+</button>
+</div>
+
+<section id="memories">
+<h2>My Favourite Person</h2>
+<p>Every picture holds a little piece of happiness.</p>
+<div class="gallery">
+<img src="photos/photo1.jpg" alt="Suh">
+<img src="photos/photo2.jpg" alt="Memory 2">
+<img src="photos/photo3.jpg" alt="Memory 3">
+<img src="photos/photo4.jpg" alt="Memory 4">
+<img src="photos/photo5.jpg" alt="Memory 5">
+<img src="photos/photo6.jpg" alt="Memory 6">
+<img src="photos/photo7.jpg" alt="Memory 7">
+</div>
+</section>
+
+<section>
+<h2>Our Song ♫</h2>
+<div class="card">
+<p>Perfect — Ed Sheeran</p>
+<p>Every love story has a song. This one reminds me of you.</p>
+<audio controls preload="none">
+<source src="music/perfect.mp3" type="audio/mpeg">
+</audio>
+</div>
+</section>
+
+<section>
+<h2>A Letter For You 💌</h2>
+<div class="card">
+Dear Suh,<br><br>
+I may not always find the perfect words,
+but I hope you never doubt how special you are to me.
+
+You make ordinary moments feel beautiful.
+And every little memory with you means more
+than I can ever explain.<br><br>
+
+If I could choose again,<br>
+I would still choose you. ♡<br><br>
+
+Always with love.
+</div>
+</section>
+
+<footer>
+Made with love, only for Suh ♡<br>
+Forever a little piece of my heart.
+</footer>
+
+</body>
+</html>
